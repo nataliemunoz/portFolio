@@ -1,0 +1,40 @@
+# Dependencias
+node_modules/
+
+# Entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+
+# Cache
+.cache/
+.tmp/
+coverage/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Producción / compilados
+dist/
+build/
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# PM2 (si lo usas)
+pids/
+*.pid
+*.seed
+
+# VSCode
+.vscode/
