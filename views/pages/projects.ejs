@@ -1,0 +1,11 @@
+<h1>Todos los proyectos</h1>
+
+<div class="projects-container">
+    <% projects.forEach(project => { %>
+        <div class="project-card">
+            <img src="<%= project.image %>" alt="">
+            <h3><%= project.title %></h3>
+            <a href="/projects/<%= project.id %>">Ver detalle</a>
+        </div>
+    <% }) %>
+</div>

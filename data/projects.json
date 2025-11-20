@@ -1,0 +1,26 @@
+[
+  {
+      "id": 1,
+      "title": "Sistema de Gestión",
+      "description": "Aplicación CRUD de empleados.",
+      "image": "/img/proyecto1.png",
+      "tech": "Node, Express, JavaScript",
+      "category": "Web"
+  },
+  {
+      "id": 2,
+      "title": "Tienda en Línea",
+      "description": "E-commerce con carrito de compras.",
+      "image": "/img/proyecto2.png",
+      "tech": "React, Redux, Firebase",
+      "category": "Web"
+  },
+  {
+      "id": 3,
+      "title": "Blog Personal",
+      "description": "Plataforma para compartir artículos.",
+      "image": "/img/proyecto3.png",
+      "tech": "Django, Python, SQLite",
+      "category": "Web"
+  }
+]

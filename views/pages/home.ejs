@@ -1,0 +1,59 @@
+<section class="hero">
+    <div class="hero-content">
+        <h1>Hola, soy Natalie Muñoz <span>Desarrolladora Full Stack</span></h1>
+        <p class="hero-subtitle">
+            Apasionada por crear soluciones reales utilizando JavaScript, Python, Node.js,
+            bases de datos y tecnologías modernas. He completado 3 bootcamps intensivos 
+            que reforzaron mis habilidades tanto en frontend como backend.
+        </p>
+
+        <a href="/projects" class="btn-primary">Ver mis proyectos</a>
+        <a href="/contact" class="btn-secondary">Contáctame</a>
+    </div>
+</section>
+
+<section class="about">
+    <h2>Sobre mí</h2>
+    <p>
+        Soy una desarrolladora centrada, motivada y comprometida con el aprendizaje constante.
+        Me gustan los desafíos, trabajar en equipo y entregar soluciones con impacto real.
+        Tengo objetivos claros: crecer profesionalmente, aportar valor y convertirme en un
+        pilar importante dentro del equipo que confíe en mí.
+    </p>
+
+    <p>
+        Manejo tecnologías como <strong>JavaScript, Python, Node.js, HTML, CSS, Git</strong> 
+        y bases de datos relacionales y no relacionales. Mi formación incluye tres bootcamps 
+        profesionales donde desarrollé proyectos completos, tanto individuales como colaborativos.
+    </p>
+</section>
+<section class="home">
+    <h1>Bienvenido a mi portafolio</h1>
+
+    <h2>Proyectos destacados</h2>
+
+    <div class="projects-container">
+        <% projects.slice(0,3).forEach(project => { %>
+            <div class="project-card">
+                <img src="<%= project.image %>" alt="">
+                <h3><%= project.title %></h3>
+                <a href="/projects/<%= project.id %>">Ver más</a>
+            </div>
+        <% }) %>
+    </div>
+</section>
+<section class="skills">
+    <h2>Habilidades</h2>
+    <div class="skills-grid">
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Node.js</span>
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>Git / GitHub</span>
+        <span>SQL & NoSQL</span>
+        <span>APIs REST</span>
+    </div>
+</section>
+
+

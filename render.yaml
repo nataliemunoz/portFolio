@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: portafolio-node
+    env: node
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    autoDeploy: true
+    envVars:
+      NODE_ENV: production
